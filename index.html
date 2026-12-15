@@ -1,35 +1,40 @@
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>East Africa Agro Hub</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-    html, body {
-      width: 100%;
-      height: 100%;
-      overflow: hidden;
-      background: #f4f7f5;
-    }
-    iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      display: block;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>East Africa Agro Hub</title>
+    <style>
+        /* Kuondoa nafasi za pembeni ili iframe ijae skrini nzima */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden; /* Inazuia scroll bar mbili kujitokeza */
+            background-color: #ffffff;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
 </head>
 <body>
-  <iframe
-    src="https://east-africa-agro-hub.lovable.app/"
-    title="East Africa Agro Hub"
-    allow="geolocation; microphone; camera; clipboard-read; clipboard-write"
-    allowfullscreen
-  ></iframe>
+
+    <iframe 
+        src="https://east-africa-agro-hub.lovable.app/" 
+        title="East Africa Agro Hub"
+        allow="geolocation; microphone; camera; fullscreen; clipboard-read; clipboard-write"
+        allowfullscreen>
+    </iframe>
+
 </body>
 </html>
